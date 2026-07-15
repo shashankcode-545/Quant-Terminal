@@ -1,0 +1,1189 @@
+- generic [ref=e2]:
+  - generic [ref=e11]:
+    - generic [ref=e12]: Quant Terminal
+    - button [ref=e22] [cursor=pointer]:
+      - paragraph [ref=e26]: 🔍 Search (Ctrl+K)
+    - button [ref=e34] [cursor=pointer]:
+      - paragraph [ref=e38]: 📊 Dashboard
+    - button [ref=e44] [cursor=pointer]:
+      - paragraph [ref=e48]: 📈 Markets
+    - button [ref=e54] [cursor=pointer]:
+      - paragraph [ref=e58]: 📋 Watchlist
+    - button [ref=e64] [cursor=pointer]:
+      - paragraph [ref=e68]: 💼 Portfolio
+    - button [ref=e74] [cursor=pointer]:
+      - paragraph [ref=e78]: 🔬 Analysis
+    - button [ref=e84] [cursor=pointer]:
+      - paragraph [ref=e88]: 🔍 Screeners
+    - button [ref=e94] [cursor=pointer]:
+      - paragraph [ref=e98]: ⚙️ Settings
+    - button [ref=e104] [cursor=pointer]:
+      - paragraph [ref=e108]: ℹ️ About
+    - group [ref=e113]:
+      - generic "keyboard_arrow_down Quick Watchlist" [ref=e114] [cursor=pointer]:
+        - generic [ref=e115]:
+          - generic [ref=e116]: keyboard_arrow_down
+          - paragraph [ref=e120]: Quick Watchlist
+      - generic [ref=e122]:
+        - button [ref=e125] [cursor=pointer]:
+          - paragraph [ref=e129]: AAPL
+        - button [ref=e132] [cursor=pointer]:
+          - paragraph [ref=e136]: MSFT
+        - button [ref=e139] [cursor=pointer]:
+          - paragraph [ref=e143]: GOOGL
+        - button [ref=e146] [cursor=pointer]:
+          - paragraph [ref=e150]: AMZN
+        - button [ref=e153] [cursor=pointer]:
+          - paragraph [ref=e157]: META
+        - button [ref=e160] [cursor=pointer]:
+          - paragraph [ref=e164]: NVDA
+        - button [ref=e167] [cursor=pointer]:
+          - paragraph [ref=e171]: AMD
+        - button [ref=e174] [cursor=pointer]:
+          - paragraph [ref=e178]: JPM
+        - button [ref=e181] [cursor=pointer]:
+          - paragraph [ref=e185]: GS
+        - button [ref=e188] [cursor=pointer]:
+          - paragraph [ref=e192]: BAC
+    - group [ref=e195]:
+      - generic "keyboard_arrow_right Recent Searches" [ref=e196] [cursor=pointer]:
+        - generic [ref=e197]:
+          - generic [ref=e198]: keyboard_arrow_right
+          - paragraph [ref=e202]: Recent Searches
+    - group [ref=e205]:
+      - generic "keyboard_arrow_right Quick Links" [ref=e206] [cursor=pointer]:
+        - generic [ref=e207]:
+          - generic [ref=e208]: keyboard_arrow_right
+          - paragraph [ref=e212]: Quick Links
+  - generic [ref=e215]:
+    - generic [ref=e220]:
+      - generic [ref=e222]:
+        - generic [ref=e223]: Quant Terminal
+        - generic [ref=e224]: Live Market Intelligence Dashboard
+      - generic [ref=e225]:
+        - generic [ref=e228]:
+          - generic [ref=e229]: Open
+          - generic [ref=e230]: US Markets
+        - generic [ref=e233]:
+          - generic [ref=e234]: Closed
+          - generic [ref=e235]: India Markets
+        - generic [ref=e236]:
+          - text: 21:19
+          - generic [ref=e237]: Tue, Jul 14, 2026
+    - generic [ref=e238]: Market Snapshot
+    - generic [ref=e244]:
+      - generic [ref=e251]:
+        - generic [ref=e252]: S&P 500
+        - generic [ref=e253]: 7,545.70
+        - generic [ref=e254]: ▲ +0.40%
+        - generic [ref=e255]: H 7,557.44 L 7,513.23
+      - generic [ref=e271]:
+        - generic [ref=e272]: NASDAQ
+        - generic [ref=e273]: 26,123.65
+        - generic [ref=e274]: ▲ +0.97%
+        - generic [ref=e275]: H 26,164.54 L 25,912.40
+      - generic [ref=e291]:
+        - generic [ref=e292]: Dow Jones
+        - generic [ref=e293]: 52,431.88
+        - generic [ref=e294]: ▼ -0.13%
+        - generic [ref=e295]: H 52,695.06 L 52,046.36
+      - generic [ref=e311]:
+        - generic [ref=e312]: Russell 2K
+        - generic [ref=e313]: 2,966.62
+        - generic [ref=e314]: ▲ +0.46%
+        - generic [ref=e315]: H 2,977.38 L 2,957.89
+      - generic [ref=e331]:
+        - generic [ref=e332]: NIFTY 50
+        - generic [ref=e333]: 24,052.05
+        - generic [ref=e334]: ▼ -0.66%
+        - generic [ref=e335]: H 24,157.10 L 24,023.70
+      - generic [ref=e351]:
+        - generic [ref=e352]: BANKNIFTY
+        - generic [ref=e353]: 57,462.30
+        - generic [ref=e354]: ▼ -1.15%
+        - generic [ref=e355]: H 57,840.05 L 57,286.90
+      - generic [ref=e371]:
+        - generic [ref=e372]: India VIX
+        - generic [ref=e373]: "13.75"
+        - generic [ref=e374]: ▲ +3.54%
+        - generic [ref=e375]: H 13.86 L 11.66
+    - generic [ref=e387]:
+      - generic [ref=e389]:
+        - textbox "Ticker" [ref=e394]:
+          - /placeholder: Search ticker symbol...
+          - text: AAPL
+        - generic [ref=e399]:
+          - generic [ref=e400] [cursor=pointer]: AAPL
+          - generic [ref=e401] [cursor=pointer]: MSFT
+          - generic [ref=e402] [cursor=pointer]: GOOGL
+          - generic [ref=e403] [cursor=pointer]: AMZN
+          - generic [ref=e404] [cursor=pointer]: NVDA
+          - generic [ref=e405] [cursor=pointer]: TSLA
+          - generic [ref=e406] [cursor=pointer]: META
+          - generic [ref=e407] [cursor=pointer]: JPM
+      - group [ref=e413]:
+        - combobox "Period" [ref=e414]: 5Y
+        - button "Open" [ref=e415] [cursor=pointer]
+      - textbox "Compare (comma-sep)" [ref=e425]:
+        - /placeholder: "Compare: AAPL,MSFT..."
+    - generic [ref=e427]:
+      - generic [ref=e435]:
+        - img:
+          - generic:
+            - generic:
+              - generic:
+                - generic: $150
+                - generic: $200
+                - generic: $250
+                - generic: $300
+            - generic:
+              - generic:
+                - generic: "2022"
+                - generic: "2023"
+                - generic: "2024"
+                - generic: "2025"
+                - generic: "2026"
+              - generic:
+                - generic: "0"
+                - generic: 100M
+                - generic: 200M
+                - generic: 300M
+        - img:
+          - generic:
+            - generic [ref=e464]:
+              - generic [ref=e465]: VWAP
+              - generic [ref=e468]: MA 200
+              - generic [ref=e471]: MA 50
+              - generic [ref=e474]: EMA 20
+              - generic [ref=e477]: EMA 9
+            - generic [ref=e480] [cursor=pointer]:
+              - generic [ref=e481]: 1M
+              - generic [ref=e484]: 3M
+              - generic [ref=e487]: 6M
+              - generic [ref=e490]: 1Y
+              - generic [ref=e493]: 5Y
+              - generic [ref=e496]: All
+        - toolbar [ref=e499]:
+          - button "Download plot as a PNG" [ref=e501] [cursor=pointer]
+          - generic [ref=e504]:
+            - button "Zoom" [ref=e505] [cursor=pointer]
+            - button "Pan" [ref=e508] [cursor=pointer]
+            - button "Draw line" [ref=e511] [cursor=pointer]
+            - button "Erase active shape" [ref=e514] [cursor=pointer]
+          - generic [ref=e517]:
+            - button "Zoom in" [ref=e518] [cursor=pointer]
+            - button "Zoom out" [ref=e521] [cursor=pointer]
+            - button "Autoscale" [ref=e524] [cursor=pointer]
+            - button "Reset axes" [ref=e527] [cursor=pointer]
+          - button "Fullscreen" [ref=e531] [cursor=pointer]
+      - generic [ref=e540]:
+        - generic [ref=e541]:
+          - generic [ref=e542]:
+            - generic [ref=e543]: Apple Inc.
+            - generic [ref=e544]: NMS · AAPL · USD
+          - generic [ref=e545]: buy
+        - generic [ref=e546]:
+          - generic [ref=e547]: $313.97
+          - generic [ref=e548]: ▼ -1.05%
+        - generic [ref=e549]:
+          - generic [ref=e550]: Sector
+          - generic [ref=e551]: Technology
+        - generic [ref=e552]:
+          - generic [ref=e553]: Industry
+          - generic [ref=e554]: Consumer Electronics
+        - generic [ref=e555]:
+          - generic [ref=e556]: CEO
+          - generic [ref=e557]: N/A
+        - generic [ref=e558]:
+          - generic [ref=e559]: Employees
+          - generic [ref=e560]: 166,000
+        - generic [ref=e561]:
+          - generic [ref=e562]: HQ
+          - generic [ref=e563]: Cupertino, CA, United States
+        - generic [ref=e564]:
+          - generic [ref=e565]: Website
+          - generic [ref=e566]: https://www.apple.com
+        - generic [ref=e568]:
+          - generic [ref=e569]: Market Cap
+          - generic [ref=e570]: $4.61T
+        - generic [ref=e571]:
+          - generic [ref=e572]: Enterprise Val
+          - generic [ref=e573]: $4.68T
+        - generic [ref=e574]:
+          - generic [ref=e575]: P/E
+          - generic [ref=e576]: "37.78"
+        - generic [ref=e577]:
+          - generic [ref=e578]: Fwd P/E
+          - generic [ref=e579]: "32.68"
+        - generic [ref=e580]:
+          - generic [ref=e581]: PEG
+          - generic [ref=e582]: "2.55"
+        - generic [ref=e583]:
+          - generic [ref=e584]: EPS
+          - generic [ref=e585]: "8.31"
+        - generic [ref=e586]:
+          - generic [ref=e587]: Book Value
+          - generic [ref=e588]: "7.26"
+        - generic [ref=e589]:
+          - generic [ref=e590]: Div Yield
+          - generic [ref=e591]: 34.00%
+        - generic [ref=e592]:
+          - generic [ref=e593]: Beta
+          - generic [ref=e594]: "1.10"
+        - generic [ref=e595]:
+          - generic [ref=e596]: 52W High
+          - generic [ref=e597]: $323.45
+        - generic [ref=e598]:
+          - generic [ref=e599]: 52W Low
+          - generic [ref=e600]: $201.50
+        - generic [ref=e601]:
+          - generic [ref=e602]: Avg Volume
+          - generic [ref=e603]: 54.60M
+        - generic [ref=e604]:
+          - generic [ref=e605]: Target
+          - generic [ref=e606]: $316.76
+        - generic [ref=e608]:
+          - generic [ref=e609]: ROE
+          - generic [ref=e610]: 141.47%
+        - generic [ref=e611]:
+          - generic [ref=e612]: ROA
+          - generic [ref=e613]: 26.23%
+        - generic [ref=e614]:
+          - generic [ref=e615]: D/E
+          - generic [ref=e616]: "79.55"
+        - generic [ref=e617]:
+          - generic [ref=e618]: Current Ratio
+          - generic [ref=e619]: "1.07"
+        - generic [ref=e620]:
+          - generic [ref=e621]: Profit Margin
+          - generic [ref=e622]: 27.15%
+        - generic [ref=e623]:
+          - generic [ref=e624]: Op. Margin
+          - generic [ref=e625]: 32.27%
+    - generic [ref=e628]:
+      - generic [ref=e635]:
+        - generic [ref=e636]: Top Gainers
+        - generic [ref=e637]:
+          - generic [ref=e638]: "1"
+          - generic [ref=e639]: GS
+          - generic [ref=e640]: $1118.05
+          - generic [ref=e641]: ▲ +6.90%
+        - generic [ref=e642]:
+          - generic [ref=e643]: "2"
+          - generic [ref=e644]: MU
+          - generic [ref=e645]: $989.46
+          - generic [ref=e646]: ▲ +5.60%
+        - generic [ref=e647]:
+          - generic [ref=e648]: "3"
+          - generic [ref=e649]: AMD
+          - generic [ref=e650]: $564.29
+          - generic [ref=e651]: ▲ +5.59%
+        - generic [ref=e652]:
+          - generic [ref=e653]: "4"
+          - generic [ref=e654]: INTC
+          - generic [ref=e655]: $107.00
+          - generic [ref=e656]: ▲ +3.77%
+        - generic [ref=e657]:
+          - generic [ref=e658]: "5"
+          - generic [ref=e659]: AMAT
+          - generic [ref=e660]: $596.76
+          - generic [ref=e661]: ▲ +3.71%
+      - generic [ref=e668]:
+        - generic [ref=e669]: Top Losers
+        - generic [ref=e670]:
+          - generic [ref=e671]: "1"
+          - generic [ref=e672]: IBM
+          - generic [ref=e673]: $215.22
+          - generic [ref=e674]: ▼ -25.84%
+        - generic [ref=e675]:
+          - generic [ref=e676]: "2"
+          - generic [ref=e677]: ADBE
+          - generic [ref=e678]: $221.72
+          - generic [ref=e679]: ▼ -3.85%
+        - generic [ref=e680]:
+          - generic [ref=e681]: "3"
+          - generic [ref=e682]: UBER
+          - generic [ref=e683]: $72.49
+          - generic [ref=e684]: ▼ -2.38%
+        - generic [ref=e685]:
+          - generic [ref=e686]: "4"
+          - generic [ref=e687]: WFC
+          - generic [ref=e688]: $85.70
+          - generic [ref=e689]: ▼ -2.25%
+        - generic [ref=e690]:
+          - generic [ref=e691]: "5"
+          - generic [ref=e692]: MRK
+          - generic [ref=e693]: $121.33
+          - generic [ref=e694]: ▼ -2.17%
+      - generic [ref=e701]:
+        - generic [ref=e702]: Most Active
+        - generic [ref=e703]:
+          - generic [ref=e704]: "1"
+          - generic [ref=e705]: NVDA
+          - generic [ref=e706]: 44.41M
+          - generic [ref=e707]: $209.08
+          - generic [ref=e708]: ▲ +2.73%
+        - generic [ref=e709]:
+          - generic [ref=e710]: "2"
+          - generic [ref=e711]: INTC
+          - generic [ref=e712]: 43.62M
+          - generic [ref=e713]: $107.00
+          - generic [ref=e714]: ▲ +3.77%
+        - generic [ref=e715]:
+          - generic [ref=e716]: "3"
+          - generic [ref=e717]: IBM
+          - generic [ref=e718]: 37.80M
+          - generic [ref=e719]: $215.22
+          - generic [ref=e720]: ▼ -25.84%
+        - generic [ref=e721]:
+          - generic [ref=e722]: "4"
+          - generic [ref=e723]: PLTR
+          - generic [ref=e724]: 26.69M
+          - generic [ref=e725]: $131.74
+          - generic [ref=e726]: ▲ +1.31%
+        - generic [ref=e727]:
+          - generic [ref=e728]: "5"
+          - generic [ref=e729]: ORCL
+          - generic [ref=e730]: 22.59M
+          - generic [ref=e731]: $129.42
+          - generic [ref=e732]: ▼ -1.61%
+      - generic [ref=e739]:
+        - generic [ref=e740]: 52W Breakouts
+        - generic [ref=e741]:
+          - generic [ref=e742]: "1"
+          - generic [ref=e743]: SCHW
+          - generic [ref=e744]: $101.74
+          - generic [ref=e745]: "-4.70%"
+        - generic [ref=e746]:
+          - generic [ref=e747]: "2"
+          - generic [ref=e748]: LIN
+          - generic [ref=e749]: $525.15
+          - generic [ref=e750]: "-4.20%"
+        - generic [ref=e751]:
+          - generic [ref=e752]: "3"
+          - generic [ref=e753]: AMD
+          - generic [ref=e754]: $564.29
+          - generic [ref=e755]: "-3.50%"
+        - generic [ref=e756]:
+          - generic [ref=e757]: "4"
+          - generic [ref=e758]: AAPL
+          - generic [ref=e759]: $314.04
+          - generic [ref=e760]: "-2.91%"
+        - generic [ref=e761]:
+          - generic [ref=e762]: "5"
+          - generic [ref=e763]: KO
+          - generic [ref=e764]: $83.88
+          - generic [ref=e765]: "-2.10%"
+    - generic [ref=e768]:
+      - generic [ref=e775]:
+        - generic [ref=e776]: "24"
+        - generic [ref=e777]: Advancers
+      - generic [ref=e784]:
+        - generic [ref=e785]: "32"
+        - generic [ref=e786]: Decliners
+      - generic [ref=e793]:
+        - generic [ref=e794]: "0.75"
+        - generic [ref=e795]: A/D Ratio
+      - generic [ref=e802]:
+        - generic [ref=e803]: "0"
+        - generic [ref=e804]: New Highs
+    - generic [ref=e805]: Technical Indicators
+    - generic [ref=e812]:
+      - generic [ref=e819]:
+        - generic [ref=e820]: "63.2"
+        - generic [ref=e821]: RSI
+        - generic [ref=e824]: Neutral
+      - generic [ref=e831]:
+        - generic [ref=e832]: "5.41"
+        - generic [ref=e833]: MACD
+        - generic [ref=e834]: Bullish
+        - generic [ref=e835]: Signal 3.14
+      - generic [ref=e842]:
+        - generic [ref=e843]: "8.98"
+        - generic [ref=e844]: ATR
+        - generic [ref=e845]: Volatility
+      - generic [ref=e852]:
+        - generic [ref=e853]: "25.8"
+        - generic [ref=e854]: ADX
+        - generic [ref=e857]: Strong Trend
+      - generic [ref=e864]:
+        - generic [ref=e865]: 54%
+        - generic [ref=e866]: Bollinger
+        - generic [ref=e870]: Upper
+      - generic [ref=e877]:
+        - generic [ref=e878]: ↑
+        - generic [ref=e879]: Trend
+        - generic [ref=e880]: Weak ↑
+    - generic [ref=e881]: Watchlist
+    - button [ref=e893] [cursor=pointer]:
+      - paragraph [ref=e897]: 📥 CSV
+    - table [ref=e905]:
+      - rowgroup [ref=e906]:
+        - row [ref=e907]:
+          - columnheader "Ticker" [ref=e908]
+          - columnheader "Price" [ref=e909]
+          - columnheader "Chg %" [ref=e910]
+          - columnheader "Volume" [ref=e911]
+          - columnheader "RSI" [ref=e912]
+          - columnheader "Trend" [ref=e913]
+          - columnheader "Signal" [ref=e914]
+      - rowgroup [ref=e915]:
+        - row [ref=e916]:
+          - cell "AAPL" [ref=e917]
+          - cell "314.04" [ref=e918]
+          - cell "-1.03%" [ref=e919]
+          - cell "12.64M" [ref=e920]
+          - cell "63.3" [ref=e921]
+          - cell "↓" [ref=e922]
+          - cell "HOLD" [ref=e923]
+        - row [ref=e925]:
+          - cell "MSFT" [ref=e926]
+          - cell "384.69" [ref=e927]
+          - cell "-1.61%" [ref=e928]
+          - cell "11.82M" [ref=e929]
+          - cell "55.8" [ref=e930]
+          - cell "↓" [ref=e931]
+          - cell "HOLD" [ref=e932]
+        - row [ref=e934]:
+          - cell "GOOGL" [ref=e935]
+          - cell "356.30" [ref=e936]
+          - cell "+1.08%" [ref=e937]
+          - cell "5.97M" [ref=e938]
+          - cell "58.6" [ref=e939]
+          - cell "↑" [ref=e940]
+          - cell "HOLD" [ref=e941]
+        - row [ref=e943]:
+          - cell "AMZN" [ref=e944]
+          - cell "245.81" [ref=e945]
+          - cell "-0.61%" [ref=e946]
+          - cell "10.45M" [ref=e947]
+          - cell "64.3" [ref=e948]
+          - cell "↓" [ref=e949]
+          - cell "HOLD" [ref=e950]
+        - row [ref=e952]:
+          - cell "META" [ref=e953]
+          - cell "656.65" [ref=e954]
+          - cell "-0.01%" [ref=e955]
+          - cell "5.28M" [ref=e956]
+          - cell "69.4" [ref=e957]
+          - cell "↓" [ref=e958]
+          - cell "HOLD" [ref=e959]
+        - row [ref=e961]:
+          - cell "NVDA" [ref=e962]
+          - cell "209.08" [ref=e963]
+          - cell "+2.73%" [ref=e964]
+          - cell "44.41M" [ref=e965]
+          - cell "58.7" [ref=e966]
+          - cell "↑" [ref=e967]
+          - cell "BUY" [ref=e968]
+        - row [ref=e970]:
+          - cell "AMD" [ref=e971]
+          - cell "564.29" [ref=e972]
+          - cell "+5.59%" [ref=e973]
+          - cell "11.68M" [ref=e974]
+          - cell "57.1" [ref=e975]
+          - cell "↑" [ref=e976]
+          - cell "BUY" [ref=e977]
+        - row [ref=e979]:
+          - cell "JPM" [ref=e980]
+          - cell "341.39" [ref=e981]
+          - cell "+2.05%" [ref=e982]
+          - cell "6.22M" [ref=e983]
+          - cell "59.2" [ref=e984]
+          - cell "↑" [ref=e985]
+          - cell "BUY" [ref=e986]
+        - row [ref=e988]:
+          - cell "GS" [ref=e989]
+          - cell "1118.05" [ref=e990]
+          - cell "+6.90%" [ref=e991]
+          - cell "1.82M" [ref=e992]
+          - cell "54.5" [ref=e993]
+          - cell "↑" [ref=e994]
+          - cell "BUY" [ref=e995]
+        - row [ref=e997]:
+          - cell "BAC" [ref=e998]
+          - cell "60.67" [ref=e999]
+          - cell "+1.97%" [ref=e1000]
+          - cell "21.42M" [ref=e1001]
+          - cell "65.2" [ref=e1002]
+          - cell "↑" [ref=e1003]
+          - cell "HOLD" [ref=e1004]
+        - row [ref=e1006]:
+          - cell "V" [ref=e1007]
+          - cell "357.62" [ref=e1008]
+          - cell "-0.03%" [ref=e1009]
+          - cell "1.37M" [ref=e1010]
+          - cell "73.5" [ref=e1011]
+          - cell "↓" [ref=e1012]
+          - cell "HOLD" [ref=e1013]
+        - row [ref=e1015]:
+          - cell "MA" [ref=e1016]
+          - cell "540.15" [ref=e1017]
+          - cell "+0.46%" [ref=e1018]
+          - cell "1.13M" [ref=e1019]
+          - cell "75.7" [ref=e1020]
+          - cell "↑" [ref=e1021]
+          - cell "HOLD" [ref=e1022]
+        - row [ref=e1024]:
+          - cell "WFC" [ref=e1025]
+          - cell "85.70" [ref=e1026]
+          - cell "-2.25%" [ref=e1027]
+          - cell "14.67M" [ref=e1028]
+          - cell "55.5" [ref=e1029]
+          - cell "↓" [ref=e1030]
+          - cell "HOLD" [ref=e1031]
+        - row [ref=e1033]:
+          - cell "JNJ" [ref=e1034]
+          - cell "253.58" [ref=e1035]
+          - cell "-1.63%" [ref=e1036]
+          - cell "2.58M" [ref=e1037]
+          - cell "62.1" [ref=e1038]
+          - cell "↓" [ref=e1039]
+          - cell "HOLD" [ref=e1040]
+        - row [ref=e1042]:
+          - cell "PFE" [ref=e1043]
+          - cell "24.25" [ref=e1044]
+          - cell "-0.94%" [ref=e1045]
+          - cell "11.80M" [ref=e1046]
+          - cell "44.7" [ref=e1047]
+          - cell "↓" [ref=e1048]
+          - cell "HOLD" [ref=e1049]
+        - row [ref=e1051]:
+          - cell "UNH" [ref=e1052]
+          - cell "427.65" [ref=e1053]
+          - cell "-0.34%" [ref=e1054]
+          - cell "1.91M" [ref=e1055]
+          - cell "60.3" [ref=e1056]
+          - cell "↓" [ref=e1057]
+          - cell "HOLD" [ref=e1058]
+        - row [ref=e1060]:
+          - cell "ABBV" [ref=e1061]
+          - cell "245.40" [ref=e1062]
+          - cell "-1.05%" [ref=e1063]
+          - cell "1.10M" [ref=e1064]
+          - cell "61.0" [ref=e1065]
+          - cell "↓" [ref=e1066]
+          - cell "HOLD" [ref=e1067]
+        - row [ref=e1069]:
+          - cell "MRK" [ref=e1070]
+          - cell "121.33" [ref=e1071]
+          - cell "-2.17%" [ref=e1072]
+          - cell "2.20M" [ref=e1073]
+          - cell "52.8" [ref=e1074]
+          - cell "↓" [ref=e1075]
+          - cell "HOLD" [ref=e1076]
+        - row [ref=e1078]:
+          - cell "WMT" [ref=e1079]
+          - cell "114.57" [ref=e1080]
+          - cell "-0.18%" [ref=e1081]
+          - cell "4.62M" [ref=e1082]
+          - cell "38.4" [ref=e1083]
+          - cell "↓" [ref=e1084]
+          - cell "HOLD" [ref=e1085]
+        - row [ref=e1087]:
+          - cell "TSLA" [ref=e1088]
+          - cell "397.62" [ref=e1089]
+          - cell "+0.72%" [ref=e1090]
+          - cell "11.22M" [ref=e1091]
+          - cell "54.7" [ref=e1092]
+          - cell "↑" [ref=e1093]
+          - cell "HOLD" [ref=e1094]
+        - row [ref=e1096]:
+          - cell "HD" [ref=e1097]
+          - cell "338.11" [ref=e1098]
+          - cell "+0.30%" [ref=e1099]
+          - cell "859.35K" [ref=e1100]
+          - cell "59.3" [ref=e1101]
+          - cell "↑" [ref=e1102]
+          - cell "HOLD" [ref=e1103]
+        - row [ref=e1105]:
+          - cell "MCD" [ref=e1106]
+          - cell "270.15" [ref=e1107]
+          - cell "-0.90%" [ref=e1108]
+          - cell "1.09M" [ref=e1109]
+          - cell "48.5" [ref=e1110]
+          - cell "↓" [ref=e1111]
+          - cell "HOLD" [ref=e1112]
+        - row [ref=e1114]:
+          - cell "NKE" [ref=e1115]
+          - cell "42.88" [ref=e1116]
+          - cell "-2.02%" [ref=e1117]
+          - cell "5.70M" [ref=e1118]
+          - cell "52.4" [ref=e1119]
+          - cell "↓" [ref=e1120]
+          - cell "HOLD" [ref=e1121]
+        - row [ref=e1123]:
+          - cell "SBUX" [ref=e1124]
+          - cell "107.36" [ref=e1125]
+          - cell "+0.02%" [ref=e1126]
+          - cell "1.45M" [ref=e1127]
+          - cell "68.6" [ref=e1128]
+          - cell "↑" [ref=e1129]
+          - cell "HOLD" [ref=e1130]
+        - row [ref=e1132]:
+          - cell "KO" [ref=e1133]
+          - cell "83.88" [ref=e1134]
+          - cell "-0.45%" [ref=e1135]
+          - cell "3.62M" [ref=e1136]
+          - cell "64.1" [ref=e1137]
+          - cell "↓" [ref=e1138]
+          - cell "HOLD" [ref=e1139]
+        - row [ref=e1141]:
+          - cell "PEP" [ref=e1142]
+          - cell "136.41" [ref=e1143]
+          - cell "-1.50%" [ref=e1144]
+          - cell "1.92M" [ref=e1145]
+          - cell "41.5" [ref=e1146]
+          - cell "↓" [ref=e1147]
+          - cell "HOLD" [ref=e1148]
+        - row [ref=e1150]:
+          - cell "COST" [ref=e1151]
+          - cell "923.71" [ref=e1152]
+          - cell "-0.29%" [ref=e1153]
+          - cell "396.50K" [ref=e1154]
+          - cell "38.9" [ref=e1155]
+          - cell "↓" [ref=e1156]
+          - cell "HOLD" [ref=e1157]
+        - row [ref=e1159]:
+          - cell "XOM" [ref=e1160]
+          - cell "144.84" [ref=e1161]
+          - cell "+0.23%" [ref=e1162]
+          - cell "4.70M" [ref=e1163]
+          - cell "60.5" [ref=e1164]
+          - cell "↑" [ref=e1165]
+          - cell "HOLD" [ref=e1166]
+        - row [ref=e1168]:
+          - cell "CVX" [ref=e1169]
+          - cell "181.91" [ref=e1170]
+          - cell "-0.16%" [ref=e1171]
+          - cell "2.20M" [ref=e1172]
+          - cell "58.5" [ref=e1173]
+          - cell "↓" [ref=e1174]
+          - cell "HOLD" [ref=e1175]
+        - row [ref=e1177]:
+          - cell "COP" [ref=e1178]
+          - cell "111.01" [ref=e1179]
+          - cell "-1.63%" [ref=e1180]
+          - cell "1.84M" [ref=e1181]
+          - cell "52.0" [ref=e1182]
+          - cell "↓" [ref=e1183]
+          - cell "HOLD" [ref=e1184]
+        - row [ref=e1186]:
+          - cell "GE" [ref=e1187]
+          - cell "355.15" [ref=e1188]
+          - cell "+0.49%" [ref=e1189]
+          - cell "878.87K" [ref=e1190]
+          - cell "49.3" [ref=e1191]
+          - cell "↑" [ref=e1192]
+          - cell "HOLD" [ref=e1193]
+        - row [ref=e1195]:
+          - cell "CAT" [ref=e1196]
+          - cell "936.12" [ref=e1197]
+          - cell "+0.50%" [ref=e1198]
+          - cell "666.26K" [ref=e1199]
+          - cell "43.9" [ref=e1200]
+          - cell "↑" [ref=e1201]
+          - cell "HOLD" [ref=e1202]
+        - row [ref=e1204]:
+          - cell "BA" [ref=e1205]
+          - cell "219.59" [ref=e1206]
+          - cell "+1.89%" [ref=e1207]
+          - cell "1.06M" [ref=e1208]
+          - cell "52.8" [ref=e1209]
+          - cell "↑" [ref=e1210]
+          - cell "HOLD" [ref=e1211]
+        - row [ref=e1213]:
+          - cell "MMM" [ref=e1214]
+          - cell "156.78" [ref=e1215]
+          - cell "-0.58%" [ref=e1216]
+          - cell "514.35K" [ref=e1217]
+          - cell "39.6" [ref=e1218]
+          - cell "↓" [ref=e1219]
+          - cell "HOLD" [ref=e1220]
+        - row [ref=e1222]:
+          - cell "HON" [ref=e1223]
+          - cell "222.93" [ref=e1224]
+          - cell "+0.31%" [ref=e1225]
+          - cell "575.98K" [ref=e1226]
+          - cell "41.9" [ref=e1227]
+          - cell "↑" [ref=e1228]
+          - cell "HOLD" [ref=e1229]
+        - row [ref=e1231]:
+          - cell "DIS" [ref=e1232]
+          - cell "96.04" [ref=e1233]
+          - cell "+0.04%" [ref=e1234]
+          - cell "2.56M" [ref=e1235]
+          - cell "30.0" [ref=e1236]
+          - cell "↑" [ref=e1237]
+          - cell "BUY" [ref=e1238]
+        - row [ref=e1240]:
+          - cell "PYPL" [ref=e1241]
+          - cell "46.74" [ref=e1242]
+          - cell "-1.92%" [ref=e1243]
+          - cell "3.56M" [ref=e1244]
+          - cell "70.2" [ref=e1245]
+          - cell "↓" [ref=e1246]
+          - cell "HOLD" [ref=e1247]
+        - row [ref=e1249]:
+          - cell "UBER" [ref=e1250]
+          - cell "72.49" [ref=e1251]
+          - cell "-2.38%" [ref=e1252]
+          - cell "7.19M" [ref=e1253]
+          - cell "56.0" [ref=e1254]
+          - cell "↓" [ref=e1255]
+          - cell "HOLD" [ref=e1256]
+        - row [ref=e1258]:
+          - cell "PLTR" [ref=e1259]
+          - cell "131.74" [ref=e1260]
+          - cell "+1.31%" [ref=e1261]
+          - cell "26.69M" [ref=e1262]
+          - cell "65.3" [ref=e1263]
+          - cell "↑" [ref=e1264]
+          - cell "HOLD" [ref=e1265]
+        - row [ref=e1267]:
+          - cell "NFLX" [ref=e1268]
+          - cell "73.61" [ref=e1269]
+          - cell "-0.29%" [ref=e1270]
+          - cell "12.68M" [ref=e1271]
+          - cell "52.1" [ref=e1272]
+          - cell "↓" [ref=e1273]
+          - cell "HOLD" [ref=e1274]
+        - row [ref=e1276]:
+          - cell "ADBE" [ref=e1277]
+          - cell "221.72" [ref=e1278]
+          - cell "-3.85%" [ref=e1279]
+          - cell "2.17M" [ref=e1280]
+          - cell "71.1" [ref=e1281]
+          - cell "↓" [ref=e1282]
+          - cell "SELL" [ref=e1283]
+        - row [ref=e1285]:
+          - cell "CRM" [ref=e1286]
+          - cell "168.78" [ref=e1287]
+          - cell "-1.43%" [ref=e1288]
+          - cell "5.34M" [ref=e1289]
+          - cell "67.0" [ref=e1290]
+          - cell "↓" [ref=e1291]
+          - cell "HOLD" [ref=e1292]
+        - row [ref=e1294]:
+          - cell "IBM" [ref=e1295]
+          - cell "215.22" [ref=e1296]
+          - cell "-25.84%" [ref=e1297]
+          - cell "37.80M" [ref=e1298]
+          - cell "33.5" [ref=e1299]
+          - cell "↓" [ref=e1300]
+          - cell "HOLD" [ref=e1301]
+        - row [ref=e1303]:
+          - cell "AVGO" [ref=e1304]
+          - cell "395.49" [ref=e1305]
+          - cell "+2.98%" [ref=e1306]
+          - cell "8.02M" [ref=e1307]
+          - cell "56.2" [ref=e1308]
+          - cell "↑" [ref=e1309]
+          - cell "BUY" [ref=e1310]
+        - row [ref=e1312]:
+          - cell "TMO" [ref=e1313]
+          - cell "532.55" [ref=e1314]
+          - cell "+0.76%" [ref=e1315]
+          - cell "539.87K" [ref=e1316]
+          - cell "77.9" [ref=e1317]
+          - cell "↑" [ref=e1318]
+          - cell "HOLD" [ref=e1319]
+        - row [ref=e1321]:
+          - cell "LIN" [ref=e1322]
+          - cell "525.15" [ref=e1323]
+          - cell "+0.21%" [ref=e1324]
+          - cell "455.39K" [ref=e1325]
+          - cell "57.2" [ref=e1326]
+          - cell "↑" [ref=e1327]
+          - cell "HOLD" [ref=e1328]
+        - row [ref=e1330]:
+          - cell "QCOM" [ref=e1331]
+          - cell "180.38" [ref=e1332]
+          - cell "-1.96%" [ref=e1333]
+          - cell "4.27M" [ref=e1334]
+          - cell "34.3" [ref=e1335]
+          - cell "↓" [ref=e1336]
+          - cell "HOLD" [ref=e1337]
+        - row [ref=e1339]:
+          - cell "TXN" [ref=e1340]
+          - cell "308.11" [ref=e1341]
+          - cell "+3.20%" [ref=e1342]
+          - cell "1.56M" [ref=e1343]
+          - cell "51.6" [ref=e1344]
+          - cell "↑" [ref=e1345]
+          - cell "BUY" [ref=e1346]
+        - row [ref=e1348]:
+          - cell "SPGI" [ref=e1349]
+          - cell "434.56" [ref=e1350]
+          - cell "-0.75%" [ref=e1351]
+          - cell "287.03K" [ref=e1352]
+          - cell "74.0" [ref=e1353]
+          - cell "↓" [ref=e1354]
+          - cell "HOLD" [ref=e1355]
+        - row [ref=e1357]:
+          - cell "BLK" [ref=e1358]
+          - cell "1026.77" [ref=e1359]
+          - cell "-0.46%" [ref=e1360]
+          - cell "173.03K" [ref=e1361]
+          - cell "52.8" [ref=e1362]
+          - cell "↓" [ref=e1363]
+          - cell "HOLD" [ref=e1364]
+        - row [ref=e1366]:
+          - cell "SCHW" [ref=e1367]
+          - cell "101.74" [ref=e1368]
+          - cell "-0.63%" [ref=e1369]
+          - cell "2.33M" [ref=e1370]
+          - cell "72.0" [ref=e1371]
+          - cell "↓" [ref=e1372]
+          - cell "HOLD" [ref=e1373]
+        - row [ref=e1375]:
+          - cell "INTC" [ref=e1376]
+          - cell "107.00" [ref=e1377]
+          - cell "+3.77%" [ref=e1378]
+          - cell "43.62M" [ref=e1379]
+          - cell "31.0" [ref=e1380]
+          - cell "↑" [ref=e1381]
+          - cell "BUY" [ref=e1382]
+        - row [ref=e1384]:
+          - cell "CSCO" [ref=e1385]
+          - cell "118.54" [ref=e1386]
+          - cell "-0.60%" [ref=e1387]
+          - cell "5.20M" [ref=e1388]
+          - cell "46.7" [ref=e1389]
+          - cell "↓" [ref=e1390]
+          - cell "HOLD" [ref=e1391]
+        - row [ref=e1393]:
+          - cell "ORCL" [ref=e1394]
+          - cell "129.42" [ref=e1395]
+          - cell "-1.61%" [ref=e1396]
+          - cell "22.59M" [ref=e1397]
+          - cell "14.5" [ref=e1398]
+          - cell "↓" [ref=e1399]
+          - cell "HOLD" [ref=e1400]
+        - row [ref=e1402]:
+          - cell "AMAT" [ref=e1403]
+          - cell "596.76" [ref=e1404]
+          - cell "+3.71%" [ref=e1405]
+          - cell "2.44M" [ref=e1406]
+          - cell "51.1" [ref=e1407]
+          - cell "↑" [ref=e1408]
+          - cell "BUY" [ref=e1409]
+        - row [ref=e1411]:
+          - cell "MU" [ref=e1412]
+          - cell "989.46" [ref=e1413]
+          - cell "+5.60%" [ref=e1414]
+          - cell "16.42M" [ref=e1415]
+          - cell "45.3" [ref=e1416]
+          - cell "↑" [ref=e1417]
+          - cell "BUY" [ref=e1418]
+    - generic [ref=e1420]: Recent OHLC
+    - button [ref=e1432] [cursor=pointer]:
+      - paragraph [ref=e1436]: 📥 CSV
+    - table [ref=e1444]:
+      - rowgroup [ref=e1445]:
+        - row [ref=e1446]:
+          - columnheader "Date" [ref=e1447]
+          - columnheader "Open" [ref=e1448]
+          - columnheader "High" [ref=e1449]
+          - columnheader "Low" [ref=e1450]
+          - columnheader "Close" [ref=e1451]
+          - columnheader "Vol" [ref=e1452]
+          - columnheader "Chg %" [ref=e1453]
+      - rowgroup [ref=e1454]:
+        - row [ref=e1455]:
+          - cell "Jul 14, 2026" [ref=e1456]
+          - cell "313.64" [ref=e1457]
+          - cell "316.19" [ref=e1458]
+          - cell "311.91" [ref=e1459]
+          - cell "313.97" [ref=e1460]
+          - cell "12.64M" [ref=e1461]
+          - cell "-1.05%" [ref=e1462]
+        - row [ref=e1463]:
+          - cell "Jul 13, 2026" [ref=e1464]
+          - cell "317.02" [ref=e1465]
+          - cell "323.45" [ref=e1466]
+          - cell "315.78" [ref=e1467]
+          - cell "317.31" [ref=e1468]
+          - cell "43.21M" [ref=e1469]
+          - cell "+0.63%" [ref=e1470]
+        - row [ref=e1471]:
+          - cell "Jul 10, 2026" [ref=e1472]
+          - cell "314.72" [ref=e1473]
+          - cell "316.91" [ref=e1474]
+          - cell "312.17" [ref=e1475]
+          - cell "315.32" [ref=e1476]
+          - cell "34.13M" [ref=e1477]
+          - cell "-0.28%" [ref=e1478]
+        - row [ref=e1479]:
+          - cell "Jul 09, 2026" [ref=e1480]
+          - cell "310.51" [ref=e1481]
+          - cell "316.53" [ref=e1482]
+          - cell "308.16" [ref=e1483]
+          - cell "316.22" [ref=e1484]
+          - cell "48.12M" [ref=e1485]
+          - cell "+0.90%" [ref=e1486]
+        - row [ref=e1487]:
+          - cell "Jul 08, 2026" [ref=e1488]
+          - cell "311.91" [ref=e1489]
+          - cell "314.82" [ref=e1490]
+          - cell "307.05" [ref=e1491]
+          - cell "313.39" [ref=e1492]
+          - cell "41.32M" [ref=e1493]
+          - cell "+0.88%" [ref=e1494]
+        - row [ref=e1495]:
+          - cell "Jul 07, 2026" [ref=e1496]
+          - cell "315.29" [ref=e1497]
+          - cell "315.48" [ref=e1498]
+          - cell "310.15" [ref=e1499]
+          - cell "310.66" [ref=e1500]
+          - cell "42.49M" [ref=e1501]
+          - cell "-0.64%" [ref=e1502]
+        - row [ref=e1503]:
+          - cell "Jul 06, 2026" [ref=e1504]
+          - cell "307.36" [ref=e1505]
+          - cell "314.20" [ref=e1506]
+          - cell "307.00" [ref=e1507]
+          - cell "312.66" [ref=e1508]
+          - cell "53.59M" [ref=e1509]
+          - cell "+1.31%" [ref=e1510]
+        - row [ref=e1511]:
+          - cell "Jul 02, 2026" [ref=e1512]
+          - cell "294.12" [ref=e1513]
+          - cell "309.42" [ref=e1514]
+          - cell "293.68" [ref=e1515]
+          - cell "308.63" [ref=e1516]
+          - cell "75.35M" [ref=e1517]
+          - cell "+4.84%" [ref=e1518]
+        - row [ref=e1519]:
+          - cell "Jul 01, 2026" [ref=e1520]
+          - cell "293.44" [ref=e1521]
+          - cell "296.59" [ref=e1522]
+          - cell "289.20" [ref=e1523]
+          - cell "294.38" [ref=e1524]
+          - cell "50.16M" [ref=e1525]
+          - cell "+1.73%" [ref=e1526]
+        - row [ref=e1527]:
+          - cell "Jun 30, 2026" [ref=e1528]
+          - cell "281.17" [ref=e1529]
+          - cell "289.94" [ref=e1530]
+          - cell "280.70" [ref=e1531]
+          - cell "289.36" [ref=e1532]
+          - cell "65.10M" [ref=e1533]
+          - cell "+2.70%" [ref=e1534]
+        - row [ref=e1535]:
+          - cell "Jun 29, 2026" [ref=e1536]
+          - cell "286.73" [ref=e1537]
+          - cell "288.37" [ref=e1538]
+          - cell "279.85" [ref=e1539]
+          - cell "281.74" [ref=e1540]
+          - cell "66.43M" [ref=e1541]
+          - cell "-0.72%" [ref=e1542]
+        - row [ref=e1543]:
+          - cell "Jun 26, 2026" [ref=e1544]
+          - cell "275.00" [ref=e1545]
+          - cell "285.95" [ref=e1546]
+          - cell "274.21" [ref=e1547]
+          - cell "283.78" [ref=e1548]
+          - cell "261.78M" [ref=e1549]
+          - cell "+3.14%" [ref=e1550]
+        - row [ref=e1551]:
+          - cell "Jun 25, 2026" [ref=e1552]
+          - cell "287.40" [ref=e1553]
+          - cell "288.80" [ref=e1554]
+          - cell "273.75" [ref=e1555]
+          - cell "275.15" [ref=e1556]
+          - cell "107.01M" [ref=e1557]
+          - cell "-6.12%" [ref=e1558]
+        - row [ref=e1559]:
+          - cell "Jun 24, 2026" [ref=e1560]
+          - cell "295.36" [ref=e1561]
+          - cell "299.70" [ref=e1562]
+          - cell "292.94" [ref=e1563]
+          - cell "293.08" [ref=e1564]
+          - cell "53.08M" [ref=e1565]
+          - cell "-0.41%" [ref=e1566]
+        - row [ref=e1567]:
+          - cell "Jun 23, 2026" [ref=e1568]
+          - cell "297.54" [ref=e1569]
+          - cell "301.64" [ref=e1570]
+          - cell "294.18" [ref=e1571]
+          - cell "294.30" [ref=e1572]
+          - cell "52.01M" [ref=e1573]
+          - cell "-0.91%" [ref=e1574]
+        - row [ref=e1575]:
+          - cell "Jun 22, 2026" [ref=e1576]
+          - cell "297.31" [ref=e1577]
+          - cell "302.42" [ref=e1578]
+          - cell "296.76" [ref=e1579]
+          - cell "297.01" [ref=e1580]
+          - cell "44.88M" [ref=e1581]
+          - cell "-0.34%" [ref=e1582]
+        - row [ref=e1583]:
+          - cell "Jun 18, 2026" [ref=e1584]
+          - cell "298.11" [ref=e1585]
+          - cell "300.57" [ref=e1586]
+          - cell "295.62" [ref=e1587]
+          - cell "298.01" [ref=e1588]
+          - cell "85.96M" [ref=e1589]
+          - cell "+0.70%" [ref=e1590]
+        - row [ref=e1591]:
+          - cell "Jun 17, 2026" [ref=e1592]
+          - cell "300.85" [ref=e1593]
+          - cell "302.07" [ref=e1594]
+          - cell "294.36" [ref=e1595]
+          - cell "295.95" [ref=e1596]
+          - cell "42.75M" [ref=e1597]
+          - cell "-1.10%" [ref=e1598]
+        - row [ref=e1599]:
+          - cell "Jun 16, 2026" [ref=e1600]
+          - cell "295.25" [ref=e1601]
+          - cell "300.48" [ref=e1602]
+          - cell "293.97" [ref=e1603]
+          - cell "299.24" [ref=e1604]
+          - cell "39.87M" [ref=e1605]
+          - cell "+0.95%" [ref=e1606]
+        - row [ref=e1607]:
+          - cell "Jun 15, 2026" [ref=e1608]
+          - cell "294.12" [ref=e1609]
+          - cell "297.78" [ref=e1610]
+          - cell "291.70" [ref=e1611]
+          - cell "296.42" [ref=e1612]
+          - cell "45.73M" [ref=e1613]
+          - cell "+1.82%" [ref=e1614]
+    - generic [ref=e1615]: Market Intelligence
+    - generic [ref=e1622]:
+      - generic [ref=e1629]:
+        - generic [ref=e1630]: VIX
+        - generic [ref=e1631]: "16.34"
+        - text: ▼ -4.78%
+      - generic [ref=e1638]:
+        - generic [ref=e1639]: US Dollar
+        - generic [ref=e1640]: "100.78"
+        - text: ▼ -0.49%
+      - generic [ref=e1647]:
+        - generic [ref=e1648]: Gold
+        - generic [ref=e1649]: 4,086.00
+        - text: ▲ +2.23%
+      - generic [ref=e1656]:
+        - generic [ref=e1657]: Silver
+        - generic [ref=e1658]: "59.37"
+        - text: ▲ +3.01%
+      - generic [ref=e1665]:
+        - generic [ref=e1666]: Crude Oil
+        - generic [ref=e1667]: "79.53"
+        - text: ▲ +1.78%
+      - generic [ref=e1674]:
+        - generic [ref=e1675]: Nat Gas
+        - generic [ref=e1676]: "2.90"
+        - text: ▲ +0.21%
+      - generic [ref=e1683]:
+        - generic [ref=e1684]: Bitcoin
+        - generic [ref=e1685]: 64,772.17
+        - text: ▲ +4.07%
+      - generic [ref=e1692]:
+        - generic [ref=e1693]: Ethereum
+        - generic [ref=e1694]: 1,879.64
+        - text: ▲ +5.98%
+      - generic [ref=e1701]:
+        - generic [ref=e1702]: 10Y Yield
+        - generic [ref=e1703]: "4.57"
+        - text: ▼ -0.95%
+      - generic [ref=e1710]:
+        - generic [ref=e1711]: Fear & Greed
+        - generic [ref=e1712]: "52"
+        - generic [ref=e1713]: Greed
+    - generic [ref=e1716]: Latest News
+    - generic [ref=e1726]:
+      - generic [ref=e1729]:
+        - link:
+          - /url: ""
+      - generic [ref=e1732]:
+        - link:
+          - /url: ""
+      - generic [ref=e1735]:
+        - link:
+          - /url: ""
+      - generic [ref=e1738]:
+        - link:
+          - /url: ""
+      - generic [ref=e1741]:
+        - link:
+          - /url: ""
+      - generic [ref=e1744]:
+        - link:
+          - /url: ""
+      - generic [ref=e1747]:
+        - link:
+          - /url: ""
+      - generic [ref=e1750]:
+        - link:
+          - /url: ""
+    - generic [ref=e1751]: AI Signal · CreditSentinel
+    - generic [ref=e1761]:
+      - generic [ref=e1762]:
+        - generic [ref=e1763]:
+          - generic [ref=e1764]: BUY
+          - generic [ref=e1765]: Signal
+        - generic [ref=e1766]:
+          - generic [ref=e1767]: 87%
+          - generic [ref=e1768]: Confidence
+        - generic [ref=e1769]:
+          - generic [ref=e1770]: "18"
+          - generic [ref=e1771]: Risk Score
+      - generic [ref=e1773]:
+        - generic [ref=e1774]: Expected Drawdown
+        - generic [ref=e1775]: 4.2%
+      - generic [ref=e1776]: Confidence Meter
+      - generic [ref=e1780]:
+        - generic [ref=e1781]: BUY
+        - text: Recommendation
+      - generic [ref=e1782]: AI model will be powered by CreditSentinel
+    - generic [ref=e1783]: Risk Analytics
+    - generic [ref=e1790]:
+      - generic [ref=e1797]:
+        - generic [ref=e1798]: 27.8%
+        - generic [ref=e1799]: Volatility
+      - generic [ref=e1806]:
+        - generic [ref=e1807]: "0.84"
+        - generic [ref=e1808]: Beta
+      - generic [ref=e1815]:
+        - generic [ref=e1816]: "0.52"
+        - generic [ref=e1817]: Sharpe
+      - generic [ref=e1824]:
+        - generic [ref=e1825]: "0.75"
+        - generic [ref=e1826]: Sortino
+      - generic [ref=e1833]:
+        - generic [ref=e1834]: "-33.4%"
+        - generic [ref=e1835]: Max DD
+      - generic [ref=e1842]:
+        - generic [ref=e1843]: "-2.72%"
+        - generic [ref=e1844]: VaR 95%
+    - generic [ref=e1845]: Sector Performance
+    - generic [ref=e1856]:
+      - img:
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic: +0.53%
+                      - generic: +0.26%
+                      - generic: +0.21%
+                      - generic: +0.04%
+                      - generic: "-0.44%"
+                      - generic: "-0.52%"
+                      - generic: "-0.57%"
+                      - generic: "-0.89%"
+            - generic:
+              - generic: Financials
+              - generic: Communication
+              - generic: Materials
+              - generic: Industrials
+              - generic: Consumer
+              - generic: Energy
+              - generic: Technology
+              - generic: Healthcare
+    - generic [ref=e1860]: Powered by Python • Streamlit • Plotly • yfinance
+    - generic [ref=e1865]: Powered by Python • Streamlit • Plotly • yfinance
